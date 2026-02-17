@@ -1,0 +1,100 @@
+1. Explain the Advantages and Disadvantages of Experience Based Testing
+
+Advantages of Experience-Based Testing:
+
+Adaptability to Sparse Documentation: 
+      Experience-based testing shines when dealing with systems that lack detailed documentation. Its flexibility makes it aviable alternative in such scenarios.
+Efficiency under Time Constraints: 
+      When time is of the essence and testing activities face tight schedules, This also proves its effectiveness by ensuring thorough testing within these limitations.
+Harnessing Domain Expertise: 
+      The true power of experience-based testing lies in tapping into the collective wisdom of domain and technology experts associated with the software. 
+      This expertise can be drawn from various sources, including business analysts, customers, and clients, enriching the testing process.
+Early Developer Feedback: 
+      By offering timely feedback to developers, this testing catalyzes swift issue resolution, contributing to smoother development cycles.
+Enhanced Familiarity with Software: 
+      Experience-based testing empowers testing teams to become intimately familiar with the product’s intricacies as the software evolves.
+Ideal for Addressing Operational Failures: 
+      Experience-based testing excels when analyzing and rectifying operational failures, showcasing its effectiveness in addressing critical issues.
+Diverse Testing Techniques at Your Disposal: 
+      Embracing experience-based testing opens the door to many testing techniques, allowing for tailored approaches based on project nuances.
+Efficient Exploratory Testing Initiation: 
+      Experience-based testing reduces the need for extensive predefined test plans, enabling testing to kick off swiftly in the early stages of development.
+Filling the Gaps in Automated Testing: 
+      Experience-based testing steps in where automated testing falls short, probing aspects of the software that resist effective automation.
+
+Disadvantages of Experience-Based Testing:
+
+Not Ideal for Detail-Centric Systems: 
+      In systems that demand meticulous test documentation, experience-based testing might not be the best fit due to its reliance on testers’ intuition.
+Repeatability Challenges: 
+      Consistently replicating test outcomes can be challenging due to the inherent variability of experience-based testing.
+Complex Coverage Assessment: 
+      Precisely measuring test coverage becomes more intricate with experience-based testing, posing a challenge to ensure comprehensive testing.
+Automation Compatibility: 
+      Experience-based tests are less conducive to subsequent automation efforts, limiting their integration into automated testing pipelines.
+Quality Tied to Tester Expertise: 
+      The quality of testing outcomes is directly linked to individual testers’ expertise, which can vary widely, introducing an element of unpredictability.
+
+ 2.Explain in detail about Defect Life Cycle
+
+The Defect Life Cycle is the journey of a defect (bug) from the time it is found until it is closed.
+It is an important concept in software testing to track defects effectively and ensure they are resolved.
+A defect life cycle helps testers, developers, and managers understand the current state of a defect and take proper action.
+
+Stages of Defect Life Cycle
+
+1. New / Open
+
+    When a tester finds a defect, it is logged in the defect tracking system.
+    Status: New
+    Action: Assigned a unique ID and reported with details.
+
+2. Assigned
+
+      The defect is assigned to a developer for fixing.
+      Developer reviews the defect and starts working on it.
+
+3. Acknowledged / Accepted
+
+      Developer acknowledges the defect.
+      They may verify it and accept it as valid.
+
+4. In Progress / Fixed
+
+      Developer fixes the defect in the code.
+      Status is updated to Fixed in the defect tracking tool.
+
+5. Ready for Retest / Retesting
+
+      The tester retests the fixed defect to check if it has been resolved.
+      Status: Retest
+
+6. Verified / Closed
+      
+      If the defect is fixed and works correctly, the tester closes it.
+      Status: Closed
+
+7. Reopen (if not fixed)
+
+      If the defect is not fixed properly, the tester reopens it.
+      Status changes back to Reopen and goes to the developer again.
+
+Importance of Defect Life Cycle :
+
+      1. Helps in tracking defects efficiently.
+
+      2. Ensures defects are fixed before release.
+
+      3. Improves communication between testers and developers.
+
+      4. Helps in reporting defect metrics for project analysis.
+
+      5. Reduces risk of missed defects in production.
+
+
+
+
+
+
+
+
